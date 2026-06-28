@@ -1,0 +1,33 @@
+{
+  "name": "abc-insurance-claims-workbench",
+  "version": "1.0.0",
+  "description": "ABC Insurance Claims Workbench - virtualized 20k+ data grid, RBAC, and large-document workspace (React + Redux + Parcel).",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel --no-cache",
+    "build": "parcel build",
+    "clean": "rimraf dist .parcel-cache"
+  },
+  "author": "Case study prototype",
+  "license": "MIT",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.2.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.1.2",
+    "react-window": "^1.8.10"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0",
+    "process": "^0.11.10",
+    "rimraf": "^5.0.10"
+  },
+  "alias": {
+    "process": "process/browser"
+  },
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Edge versions",
+    "last 2 Firefox versions"
+  ]
+}
